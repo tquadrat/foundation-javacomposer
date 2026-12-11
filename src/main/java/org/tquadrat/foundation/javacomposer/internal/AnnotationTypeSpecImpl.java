@@ -65,12 +65,12 @@ import org.tquadrat.foundation.javacomposer.TypeSpec;
  *
  *  @author Square,Inc.
  *  @modified   Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: AnnotationTypeSpecImpl.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @version $Id: AnnotationTypeSpecImpl.java 1303 2026-11-24 01:38:28Z tquadrat $
  *  @since 0.2.0
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: AnnotationTypeSpecImpl.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: AnnotationTypeSpecImpl.java 1303 2026-11-24 01:38:28Z tquadrat $" )
 @API( status = INTERNAL, since = "0.2.0" )
 public final class AnnotationTypeSpecImpl extends TypeSpecImpl
 {
@@ -84,12 +84,12 @@ public final class AnnotationTypeSpecImpl extends TypeSpecImpl
      *
      *  @author Square,Inc.
      *  @modified Thomas Thrien - thomas.thrien@tquadrat.org
-     *  @version $Id: AnnotationTypeSpecImpl.java 1258 2026-06-04 18:33:06Z tquadrat $
+     *  @version $Id: AnnotationTypeSpecImpl.java 1303 2026-11-24 01:38:28Z tquadrat $
      *  @since 0.2.0
      *
      *  @UMLGraph.link
      */
-    @ClassVersion( sourceVersion = "$Id: AnnotationTypeSpecImpl.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+    @ClassVersion( sourceVersion = "$Id: AnnotationTypeSpecImpl.java 1303 2026-11-24 01:38:28Z tquadrat $" )
     @API( status = INTERNAL, since = "0.2.0" )
     public static final class BuilderImpl extends TypeSpecImpl.BuilderImpl
     {

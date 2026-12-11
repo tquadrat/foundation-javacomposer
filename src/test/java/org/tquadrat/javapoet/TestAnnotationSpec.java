@@ -45,9 +45,9 @@ import org.tquadrat.javapoet.helper.CompilationRule;
  *
  *  @author Square,Inc.
  *  @modified Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: TestAnnotationSpec.java 1158 2026-03-14 16:23:29Z tquadrat $
+ *  @version $Id: TestAnnotationSpec.java 1303 2026-11-24 01:38:28Z tquadrat $
  */
-@ClassVersion( sourceVersion = "$Id: TestAnnotationSpec.java 1158 2026-03-14 16:23:29Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: TestAnnotationSpec.java 1303 2026-11-24 01:38:28Z tquadrat $" )
 @SuppressWarnings( {"javadoc"} )
 @RunWith( JUnit4.class )
 @DisplayName( "TestAnnotationSpec" )

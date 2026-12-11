@@ -80,13 +80,13 @@ import org.tquadrat.foundation.lang.Objects;
  *
  *  @author Square,Inc.
  *  @modified   Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: MethodSpecImpl.java 1297 2026-11-07 17:15:43Z tquadrat $
+ *  @version $Id: MethodSpecImpl.java 1303 2026-11-24 01:38:28Z tquadrat $
  *  @since 0.0.5
  *
  *  @UMLGraph.link
  */
 @SuppressWarnings( {"ClassWithTooManyFields"} )
-@ClassVersion( sourceVersion = "$Id: MethodSpecImpl.java 1297 2026-11-07 17:15:43Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: MethodSpecImpl.java 1303 2026-11-24 01:38:28Z tquadrat $" )
 @API( status = INTERNAL, since = "0.0.5" )
 public final class MethodSpecImpl implements MethodSpec
 {
@@ -99,12 +99,12 @@ public final class MethodSpecImpl implements MethodSpec
      *
      *  @author Square,Inc.
      *  @modified   Thomas Thrien - thomas.thrien@tquadrat.org
-     *  @version $Id: MethodSpecImpl.java 1297 2026-11-07 17:15:43Z tquadrat $
+     *  @version $Id: MethodSpecImpl.java 1303 2026-11-24 01:38:28Z tquadrat $
      *  @since 0.0.5
      *
      *  @UMLGraph.link
      */
-    @ClassVersion( sourceVersion = "$Id: MethodSpecImpl.java 1297 2026-11-07 17:15:43Z tquadrat $" )
+    @ClassVersion( sourceVersion = "$Id: MethodSpecImpl.java 1303 2026-11-24 01:38:28Z tquadrat $" )
     @API( status = INTERNAL, since = "0.0.5" )
     public static final class BuilderImpl implements MethodSpec.Builder
     {

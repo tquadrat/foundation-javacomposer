@@ -44,9 +44,9 @@ import org.tquadrat.foundation.testutil.TestBaseClass;
  *  {@link Builder#addAttribute(FieldSpec, boolean)}.
  *
  *  @author Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: TestBuilderAddAttribute.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @version $Id: TestBuilderAddAttribute.java 1303 2026-11-24 01:38:28Z tquadrat $
  */
-@ClassVersion( sourceVersion = "$Id: TestBuilderAddAttribute.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: TestBuilderAddAttribute.java 1303 2026-11-24 01:38:28Z tquadrat $" )
 @DisplayName( "TestBuilderAddAttribute" )
 public class TestBuilderAddAttribute extends TestBaseClass
 {

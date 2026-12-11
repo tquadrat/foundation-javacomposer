@@ -91,12 +91,12 @@ import org.tquadrat.foundation.exception.ValidationException;
  *
  *  @author Square,Inc.
  *  @modified   Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: NameAllocator.java 1151 2025-10-01 21:32:15Z tquadrat $
+ *  @version $Id: NameAllocator.java 1303 2026-11-24 01:38:28Z tquadrat $
  *  @since 0.0.5
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: NameAllocator.java 1151 2025-10-01 21:32:15Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: NameAllocator.java 1303 2026-11-24 01:38:28Z tquadrat $" )
 @API( status = STABLE, since = "0.0.5" )
 @NotRecord
 public final class NameAllocator implements Cloneable

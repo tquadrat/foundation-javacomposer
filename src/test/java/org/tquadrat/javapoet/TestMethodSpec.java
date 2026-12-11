@@ -54,7 +54,7 @@ import org.tquadrat.foundation.javacomposer.JavaComposer;
 import org.tquadrat.foundation.javacomposer.internal.MethodSpecImpl;
 import org.tquadrat.javapoet.helper.CompilationRule;
 
-@ClassVersion( sourceVersion = "$Id: TestMethodSpec.java 1158 2026-03-14 16:23:29Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: TestMethodSpec.java 1303 2026-11-24 01:38:28Z tquadrat $" )
 @SuppressWarnings( {"static-method", "javadoc"} )
 @DisplayName( "TestMethodSpec" )
 @RunWith( JUnit4.class )

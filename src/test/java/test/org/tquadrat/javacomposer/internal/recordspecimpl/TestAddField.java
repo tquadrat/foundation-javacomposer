@@ -53,7 +53,7 @@ import org.tquadrat.foundation.testutil.TestBaseClass;
  *
  *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
  */
-@ClassVersion( sourceVersion = "$Id: TestAddField.java 1076 2023-10-03 18:36:07Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: TestAddField.java 1303 2026-11-24 01:38:28Z tquadrat $" )
 @DisplayName( "test.org.tquadrat.javacomposer.internal.recordspecimpl.TestAddField" )
 public class TestAddField extends TestBaseClass
 {

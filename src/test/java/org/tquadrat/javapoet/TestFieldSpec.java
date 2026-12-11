@@ -29,7 +29,7 @@ import org.tquadrat.foundation.exception.NullArgumentException;
 import org.tquadrat.foundation.javacomposer.JavaComposer;
 
 @SuppressWarnings( {"static-method", "javadoc"} )
-@ClassVersion( sourceVersion = "$Id: TestFieldSpec.java 937 2021-12-14 21:59:00Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: TestFieldSpec.java 1303 2026-11-24 01:38:28Z tquadrat $" )
 @DisplayName( "TestFieldSpec" )
 public class TestFieldSpec
 {

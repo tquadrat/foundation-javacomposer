@@ -52,12 +52,12 @@ import org.tquadrat.foundation.javacomposer.TypeVariableName;
  *
  *  @author Square,Inc.
  *  @modified Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: TypeVariableNameImpl.java 1151 2025-10-01 21:32:15Z tquadrat $
+ *  @version $Id: TypeVariableNameImpl.java 1303 2026-11-24 01:38:28Z tquadrat $
  *  @since 0.0.5
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: TypeVariableNameImpl.java 1151 2025-10-01 21:32:15Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: TypeVariableNameImpl.java 1303 2026-11-24 01:38:28Z tquadrat $" )
 @API( status = INTERNAL, since = "0.0.5" )
 public final class TypeVariableNameImpl extends TypeNameImpl implements TypeVariableName
 {

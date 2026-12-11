@@ -40,9 +40,9 @@ import org.tquadrat.foundation.testutil.TestBaseClass;
  *  {@link org.tquadrat.foundation.javacomposer.JavaComposer}.
  *
  *  @author Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: TestCreateStaticClassBuilder.java 1076 2023-10-03 18:36:07Z tquadrat $
+ *  @version $Id: TestCreateStaticClassBuilder.java 1303 2026-11-24 01:38:28Z tquadrat $
  */
-@ClassVersion( sourceVersion = "$Id: TestCreateStaticClassBuilder.java 1076 2023-10-03 18:36:07Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: TestCreateStaticClassBuilder.java 1303 2026-11-24 01:38:28Z tquadrat $" )
 @DisplayName( "TestCreateStaticClassBuilder" )
 public class TestCreateStaticClassBuilder extends TestBaseClass
 {
