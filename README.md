@@ -12,4 +12,4 @@ This library allows the generation of Java source code.
     </dependency>
     ```
 ---  
-Last updated: 2027-01-01T11:54:43.56461889+01:00[Europe/Berlin]
+Last updated: 2027-01-01T12:02:39.156524122+01:00[Europe/Berlin]
